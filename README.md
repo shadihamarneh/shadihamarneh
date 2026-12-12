@@ -292,7 +292,7 @@ My work combines **mathematical modelling**, **programming**, **analytics**, **m
     </td>
   </tr>
   <tr>
-    <td width="50%" colspan="2">
+    <td width="50%">
       <h3>Streaming Platform Database — SQL II Project</h3>
       <p>
         A relational database design for a media-streaming service (movies, TV series, users,
@@ -306,6 +306,20 @@ My work combines **mathematical modelling**, **programming**, **analytics**, **m
         <strong>Tech:</strong> SQL (DDL/DML), MySQL Workbench, Relational Database Design, ERD
       </p>
       <a href="https://drive.google.com/file/d/17Bp7a5r6xzna8JyLwyxjjSIxSbTamUoh/view?usp=sharing">Download ZIP</a>
+    </td>
+    <td width="50%">
+      <h3>Volkswagen Dashboard — Power BI Data Visualization Project</h3>
+      <p>
+        An interactive Power BI dashboard built for the <em>Data Visualization</em> course in my
+        MSc Business Analytics & Data Science at IE University. Using Volkswagen data, the report
+        turns raw records into a multi-page, filterable view of the key metrics, designed around
+        clear visual hierarchy and data storytelling so business users can explore trends and
+        drill into the details that matter to them.
+      </p>
+      <p>
+        <strong>Tech:</strong> Power BI, Data Modelling, Dashboard Design, Data Storytelling
+      </p>
+      <a href="LINK_TO_PROJECT">View Project</a>
     </td>
   </tr>
   <tr>
