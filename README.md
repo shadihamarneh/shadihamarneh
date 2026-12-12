@@ -319,7 +319,7 @@ My work combines **mathematical modelling**, **programming**, **analytics**, **m
       <p>
         <strong>Tech:</strong> Power BI, Data Modelling, Dashboard Design, Data Storytelling
       </p>
-      <a href="LINK_TO_PROJECT">View Project</a>
+      <a href="https://github.com/shadihamarneh/volkswagen-powerbi-dashboard">View Repository</a>
     </td>
   </tr>
   <tr>
